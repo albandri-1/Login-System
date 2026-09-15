@@ -1,0 +1,61 @@
+<title>Login</title>
+
+<link rel="stylesheet" href="style.css">
+<div class="login-container">
+
+    <h1>Welcome Back</h1>
+
+    <p class="subtitle">Login to your account</p>
+
+    <form id="loginForm">
+
+        <label>Email</label>
+
+        <input
+            type="email"
+            id="loginEmail"
+            placeholder="Enter your email"
+            required
+        >
+
+
+        <label>Password</label>
+
+        <div class="password-box">
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button
+                type="button"
+                onclick="togglePassword('loginPassword')"
+            >
+                👁
+            </button>
+
+        </div>
+
+
+        <button type="submit" class="main-button">
+            Login
+        </button>
+
+    </form>
+
+
+    <p id="loginMessage"></p>
+
+
+    <p class="bottom-text">
+        Don't have an account?
+        <a href="register.html">Create Account</a>
+    </p>
+
+</div>
+
+
+<script src="script.js"></script>
