@@ -1,17 +1,27 @@
-# Login System (Learning Demo)
+# Login System — Front-End Learning Demo
 
-A small front-end project demonstrating registration, login, and a session-style welcome page.
+A browser-based registration and login demo built with **HTML, CSS, and JavaScript**. This project explores form validation, password handling, and session-style user flows.
 
 ## Features
-- Registration with basic input validation
-- Password hashing with PBKDF2 and a random salt using the Web Crypto API
-- Login state stored in `sessionStorage`
-- Responsive layout and password visibility toggle
+- User registration with basic input validation.
+- Password hashing with PBKDF2 and a random salt through the Web Crypto API.
+- Login state stored in `sessionStorage`.
+- Password visibility toggle.
+- Responsive interface.
 
-## Run locally
-Serve this folder through HTTPS or localhost so the browser can use the Web Crypto API. Register a demo account, then log in.
+## Technologies
+- HTML5
+- CSS3
+- JavaScript
+- Web Crypto API
+- sessionStorage
 
-## Important security note
-This is a **front-end learning demo only**, not production authentication. Account data is stored in the visitor's browser and all authentication logic runs on the client, so users can inspect or modify it. A real application must authenticate on a backend, store password hashes server-side with a modern password-hashing algorithm, use secure sessions/cookies, apply rate limiting, and protect sensitive routes on the server.
+## Run Locally
+Serve the project through HTTPS or localhost so the Web Crypto API is available. Register a demo account, then log in.
 
-The previous demo version stored plain-text passwords in local storage. The updated script removes that legacy `user` entry when it runs; create a new demo account after updating.
+## Security Scope
+**This is a front-end learning demo, not production authentication.** Authentication logic runs in the browser and can be inspected or modified by visitors. A production system must validate identity on a trusted backend, store password hashes server-side, use secure session cookies, enforce rate limits, and protect server-side routes.
+
+The earlier demo stored plain-text passwords in local storage. The current script removes that legacy entry when it runs; create a new demo account after updating.
+
+[Back to my portfolio](https://github.com/albandri-1/my-profile)
