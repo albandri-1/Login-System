@@ -1,32 +1,17 @@
-# Login System
+# Login System (Learning Demo)
 
-A front-end registration and login demo built with HTML, CSS, and JavaScript.
+A small front-end project demonstrating registration, login, and a session-style welcome page.
 
 ## Features
-- Create an account with a name, email, and password.
-- Validate that the password and confirmation match.
-- Log in using the saved account details.
-- Show or hide the password field.
-- Display a welcome page after login.
-- Log out and return to the login page.
+- Registration with basic input validation
+- Password hashing with PBKDF2 and a random salt using the Web Crypto API
+- Login state stored in `sessionStorage`
+- Responsive layout and password visibility toggle
 
-## Built With
-- HTML
-- CSS
-- JavaScript
-- Browser localStorage
+## Run locally
+Serve this folder through HTTPS or localhost so the browser can use the Web Crypto API. Register a demo account, then log in.
 
-## Run Locally
-1. Clone this repository.
-2. Open `index.html` in your browser.
-3. Register a demo account, then log in.
+## Important security note
+This is a **front-end learning demo only**, not production authentication. Account data is stored in the visitor's browser and all authentication logic runs on the client, so users can inspect or modify it. A real application must authenticate on a backend, store password hashes server-side with a modern password-hashing algorithm, use secure sessions/cookies, apply rate limiting, and protect sensitive routes on the server.
 
-## Project Structure
-- `index.html` — login page.
-- `register.html` — registration page.
-- `home.html` — page shown after login.
-- `style.css` — shared styles.
-- `script.js` — form handling and browser storage.
-
-## Important Note
-This is a learning project that runs entirely in the browser. It stores account details in localStorage and does not use a backend, password hashing, or server-side authentication. Do not use real passwords or sensitive information.
+The previous demo version stored plain-text passwords in local storage. The updated script removes that legacy `user` entry when it runs; create a new demo account after updating.
