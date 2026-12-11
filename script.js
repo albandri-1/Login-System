@@ -4,6 +4,12 @@ const USER_KEY = "demoUser";
 const SESSION_KEY = "demoLoggedIn";
 const HASH_ITERATIONS = 120000;
 
+// Remove credentials stored by the previous insecure demo version.
+try {
+  localStorage.removeItem("user");
+  localStorage.removeItem("loggedIn");
+} catch { /* Storage may be unavailable. */ }
+
 function showMessage(element, message, success = false) {
   if (!element) return;
   element.textContent = message;
